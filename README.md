@@ -1,4 +1,4 @@
-<h1 align="center"> NoiseTorch-ng</h1>
+<h1 align="center"> NoiseTorch-ng moded</h1>
 <h3 align="center"> Noise Supression Application for PulseAudio or Pipewire</h3>
 <p align="center"><img src="https://raw.githubusercontent.com/noisetorch/NoiseTorch/master/assets/icon/noisetorch.png" width="100" height="100"></p> 
 
@@ -20,20 +20,6 @@
 NoiseTorch-ng is an easy to use open source application for Linux with PulseAudio or PipeWire. It creates a virtual microphone that suppresses noise in any application using [RNNoise](https://github.com/xiph/rnnoise). Use whichever conferencing or VOIP application you like and simply select the filtered Virtual Microphone as input to torch the sound of your mechanical keyboard, computer fans, trains and the likes.
 
 Don't forget to leave a star ⭐ if this sounds useful to you! 
-
-## Regarding the recent security incident
-
-Due to a suspected security breach of the update server and code repository, there's
- been a concerted effort by the NoiseTorch community to ensure the source code and
- binaries are free from malicious code.
- 
- > No malicious code has been found.
- 
- You can read more about the audit that was done [here](https://github.com/noisetorch/NoiseTorch/discussions/275)
- and [here](https://github.com/noisetorch/NoiseTorch/discussions/264).
- Updates will now be retrieved from the project's releases page to avoid any risk
- of this reoccurring. We thank everyone for their trust and the love that they've
- shown towards the project in this unpleasant time. 
 
 ## Screenshot
 
@@ -125,7 +111,7 @@ Output filtering currently introduces something on the order of ~100ms with puls
 Install the Go compiler from [golang.org](https://golang.org/). And make sure you have a working C++ compiler.
 
 ```shell
- git clone https://github.com/noisetorch/NoiseTorch # Clone the repository
+ git clone https://github.com/dav473programer/NoiseTorch # Clone the repository
  cd NoiseTorch # cd into the cloned repository
  make # build it
 ```
@@ -141,7 +127,8 @@ cp ./assets/icon/noisetorch.png ~/.local/share/icons/hicolor/256x256/apps
 
 ## Special thanks to
 
-* [@lawl](https://github.com/lawl) Creator of NoiseTorch
+* [original NoiseTorch-ng](https://github.com/noisetorch/NoiseTorch) Original project. This is a fork of it.
+* [@lawl](https://github.com/lawl) Creator of the original NoiseTorch
 * [xiph.org](https://xiph.org)/[Mozilla's](https://mozilla.org) excellent [RNNoise](https://jmvalin.ca/demo/rnnoise/).
 * [@werman](https://github.com/werman/)'s [noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice/) for the inspiration
 * [@aarzilli](https://github.com/aarzilli/)'s [nucular](https://github.com/aarzilli/nucular) GUI toolkit for Go.
